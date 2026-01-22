@@ -11,10 +11,9 @@ const ThemeContext = createContext(null);
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
-// Axios instance with credentials
+// Axios instance
 const api = axios.create({
   baseURL: API,
-  withCredentials: true,
 });
 
 // Add token to all requests
