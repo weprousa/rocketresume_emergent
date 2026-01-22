@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "name": "Rocket Resume",
+    "persona": "E1 - The Anti-AI Designer",
+    "mission": "Create a world-class AI resume builder that blends professional trust with futuristic AI power.",
+    "principles": [
+      "Fusion over Imitation: Mix Corporate Trust with Sci-Fi Tech.",
+      "Emotion First: User side = Confidence & Calm. Admin side = Power & Control.",
+      "Content is King: The resume is the hero. The UI is the stage.",
+      "Zoom In: Focus on the details of the document.",
+      "Negative Space: breathing room for thought."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Space Grotesk, sans-serif",
+        "usage": "Main headings, Hero sections, Feature titles",
+        "weights": ["600", "700"],
+        "letterSpacing": "-0.02em"
+      },
+      "body": {
+        "family": "Inter, sans-serif",
+        "usage": "Paragraphs, UI elements, Resume preview text",
+        "weights": ["400", "500"],
+        "lineHeight": "1.6"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace",
+        "usage": "Code snippets, AI data processing logs, Admin stats",
+        "weights": ["400"]
+      }
+    },
+    "scale": {
+      "h1": "text-4xl md:text-6xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold",
+      "body-lg": "text-lg leading-relaxed",
+      "body-base": "text-base leading-relaxed",
+      "caption": "text-sm text-muted-foreground"
+    }
+  },
+  "colors": {
+    "palettes": {
+      "user_app": {
+        "description": "Modern Professional Blue - Trust, Clarity, Seriousness",
+        "primary": "#2563EB",
+        "primary_foreground": "#FFFFFF",
+        "secondary": "#F1F5F9",
+        "accent": "#3B82F6",
+        "background": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "border": "#E2E8F0",
+        "text_primary": "#0F172A",
+        "text_secondary": "#64748B"
+      },
+      "admin_dashboard": {
+        "description": "Sci-Fi Command Center - Dark, Neon, Data-Heavy",
+        "primary": "#06B6D4",
+        "primary_foreground": "#000000",
+        "secondary": "#1E293B",
+        "accent": "#22D3EE",
+        "background": "#020617",
+        "surface": "#0F172A",
+        "border": "#1E293B",
+        "text_primary": "#F8FAFC",
+        "text_secondary": "#94A3B8",
+        "glow": "0 0 20px rgba(6, 182, 212, 0.5)"
+      }
+    },
+    "gradients": {
+      "hero_glow": "bg-gradient-to-r from-blue-600 to-indigo-600",
+      "admin_glow": "bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 border-cyan-500/20"
+    }
+  },
+  "layout_strategies": {
+    "marketing_landing": {
+      "grid": "Mode A: Tetris Grid",
+      "spacing": "Generous (py-24, gap-12)",
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "visuals": "Asymmetrical layouts, overlapping elements, parallax scrolling"
+    },
+    "resume_builder": {
+      "layout": "Split Screen (Fixed)",
+      "left_panel": "w-1/2 overflow-y-auto p-8 bg-white border-r border-border",
+      "right_panel": "w-1/2 bg-slate-100 p-8 flex justify-center items-start overflow-y-auto",
+      "mobile": "Stack panels, use tabs to switch between Edit/Preview"
+    },
+    "admin_dashboard": {
+      "grid": "Mode B: High Density Grid",
+      "spacing": "Tight (gap-4, p-6)",
+      "style": "Bento Grid, Glassmorphism cards, Neon borders",
+      "sidebar": "Fixed, dark, collapsible"
+    },
+    "onboard_page": {
+      "style": "Excel-Style Data Grid",
+      "density": "Compact",
+      "features": "Sticky headers, zebra striping, inline editing, filter bars"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 rounded-md transition-all shadow-sm hover:shadow-md",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-4 py-2 rounded-md",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 rounded-md",
+      "admin_action": "bg-cyan-950/30 text-cyan-400 border border-cyan-500/30 hover:bg-cyan-900/50 hover:border-cyan-400/50 transition-all uppercase tracking-wider text-xs font-mono"
+    },
+    "cards": {
+      "user": "bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:shadow-md transition-all",
+      "admin": "bg-slate-900/50 backdrop-blur-md border border-slate-800 text-slate-100 rounded-lg shadow-[0_0_15px_rgba(0,0,0,0.5)] hover:border-cyan-500/30 transition-colors"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+      "admin_search": "bg-slate-950 border-slate-800 text-slate-200 focus:border-cyan-500/50 focus:ring-cyan-500/20"
+    },
+    "tables": {
+      "onboard_grid": "w-full caption-bottom text-sm border-collapse [&_tr]:border-b [&_tr]:border-border/50 [&_th]:bg-muted/50 [&_th]:text-muted-foreground [&_th]:font-medium [&_td]:p-2 [&_th]:p-2"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/70 dark:bg-black/60 border border-white/20 shadow-lg",
+    "neon_glow": "shadow-[0_0_10px_rgba(6,182,212,0.3)]",
+    "gradients": {
+      "blue_mesh": "bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-blue-100 via-transparent to-transparent",
+      "sci_fi_grid": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-in-out",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-lg",
+    "page_transition": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.3 }}"
+  },
+  "image_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1758691736975-9f7f643d178e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NjkwNzA4MDF8MA&ixlib=rb-4.1.0&q=85",
+    "ai_avatar": "https://images.unsplash.com/photo-1764336312138-14a5368a6cd3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwYWklMjB0ZWNobm9sb2d5JTIwYWJzdHJhY3QlMjBibHVlfGVufDB8fHx8MTc2OTA3MDgwM3ww&ixlib=rb-4.1.0&q=85",
+    "trust_manager": "https://images.unsplash.com/photo-1698047681452-08eba22d0c64?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHw0fHxoaXJpbmclMjBtYW5hZ2VyJTIwbG9va2luZyUyMGF0JTIwcmVzdW1lfGVufDB8fHx8MTc2OTA3MDgwNXww&ixlib=rb-4.1.0&q=85",
+    "office_vibe": "https://images.unsplash.com/photo-1758873268663-5a362616b5a7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NjkwNzA4MDF8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "1. IMPLEMENT THEME SWITCHING: Use a 'theme-mode' context. If route is '/admin', force Dark Mode (Sci-Fi). If route is '/', default to Light Mode but allow toggle.",
+    "2. RESUME BUILDER: Use a Split-Pane layout. Left side = Form Inputs (Accordion style). Right side = Live Preview (A4 aspect ratio container).",
+    "3. ADMIN DASHBOARD: Use 'Recharts' for the 20+ graphs. Style them with dark backgrounds and neon strokes.",
+    "4. ONBOARD PAGE: Use 'TanStack Table' (React Table) with Shadcn UI. Enable sorting, filtering, and pagination. Style it like a modern Excel sheet (dense rows, cell borders).",
+    "5. ROCKET AI: Create a floating 'Assistant' component that can be toggled. Use the 'ai_avatar' image as the trigger.",
+    "6. USE SHADCN: Heavily customize Shadcn components. Do not use the default look. Add 'data-testid' to everything.",
+    "7. ICONS: Use 'lucide-react' for standard UI, 'phosphor-icons' for the Admin dashboard (Duotone style looks techy)."
+  ],
+  "universal_guidelines": [
+    "Avoid generic 'AI slop' designs. No centered text blocks without purpose.",
+    "Use 2-3x more spacing than typical.",
+    "Dark colors must be rich (slate-900, zinc-950), never pure black unless for contrast.",
+    "Interactive elements must have hover states.",
+    "All images must use the provided URLs.",
+    "Do not use 'Inter' for headings. Use 'Space Grotesk'.",
+    "Ensure all text meets APCA contrast standards."
+  ]
+}
